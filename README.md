@@ -16,6 +16,8 @@ It keeps the PS2 bytecode, voices, face icons, and timing tags. It does not incl
 - `BGMINFO.DAT`: English music titles.
 - `CHAPTERFLOWINFO.DAT`: English chapter names.
 - `FLOWINFO.DAT`: English scenario flow-chart text.
+- `CONFIG.BMP`: English character names in the voice list, using the names from the PC English patch.
+- `SOUNDMODE.BMP`: English song titles, converted from the PC English `SoundMode.bmp`.
 
 ## Important script fixes
 
@@ -33,6 +35,7 @@ It keeps the PS2 bytecode, voices, face icons, and timing tags. It does not incl
 - Your own PC English patch files:
   - `BaldrForceSE/Script.pac`
   - `BaldrForceSE/Table.pac`
+  - `BaldrForceSE/BMP_adv.pac`
   - `BaldrForceSE/Dat/Waza/TOORU.WAZ`
 - About 9 GB of free space in `/tmp` while building (the ISO copy is about 4.3 GB).
 
@@ -47,6 +50,7 @@ The scripts use these working folders:
 /tmp/bfps2/patched              Repacked ALLPAC.HED and ALLPAC.MRG
 /tmp/bfpc/bins                  Extracted PC Script.pac files
 /tmp/bfpc/table                 Extracted PC Table.pac files
+/tmp/bfpc/bmp_adv                Extracted PC BMP_adv.pac files
 /tmp/bfpc/text                  Extracted PC English text
 ```
 
@@ -81,9 +85,11 @@ python3 tools/extract_text.py
 python3 tools/unpack_pac.py "$BALDR_PC/Script.pac" /tmp/bfpc/bins
 python3 tools/extract_pc_text.py
 python3 tools/unpack_pac.py "$BALDR_PC/Table.pac" /tmp/bfpc/table
+python3 tools/unpack_pac.py "$BALDR_PC/BMP_adv.pac" /tmp/bfpc/bmp_adv
 cp translations/pc_leftover_translations.tsv /tmp/bfpc/
 cp translations/ps2_only_translations.tsv /tmp/bfpc/
 cp translations/equipment_variant_translations.tsv /tmp/bfpc/
+cp translations/config_names.tsv /tmp/bfpc/
 ```
 
 ### 3. Patch the PS2 scripts
@@ -94,13 +100,14 @@ python3 tools/port_pc_text.py
 
 This creates the rebuilt scripts in `/tmp/bfps2/patched_scripts`.
 
-### 4. Patch the interface data files
+### 4. Patch the interface data files and UI textures
 
 ```bash
 python3 tools/port_interface.py
+python3 tools/port_ui_textures.py
 ```
 
-This creates the rebuilt interface files in `/tmp/bfps2/patched_data`. It reads `TOORU.WAZ` from `BALDR_PC_WAZ`.
+This creates the rebuilt interface files in `/tmp/bfps2/patched_data`. It reads `TOORU.WAZ` from `BALDR_PC_WAZ`, `SoundMode.bmp` from `/tmp/bfpc/bmp_adv`, and `config_names.tsv` from `/tmp/bfpc`.
 
 ### 5. Repack ALLPAC
 
@@ -108,7 +115,7 @@ This creates the rebuilt interface files in `/tmp/bfps2/patched_data`. It reads 
 python3 tools/repack_patch.py
 ```
 
-This creates `/tmp/bfps2/patched/ALLPAC.HED` and `/tmp/bfps2/patched/ALLPAC.MRG`.
+This creates `/tmp/bfps2/patched/ALLPAC.HED` and `/tmp/bfps2/patched/ALLPAC.MRG`. If a rebuilt file is larger than its old ALLPAC slot, the script stores it in unused space at the end of ALLPAC.MRG and updates its HED entry. ALLPAC.MRG keeps its original size.
 
 ### 6. Write the patch into a copy of the ISO
 
@@ -150,6 +157,7 @@ Press **F9** for the software renderer if the title menu is black. In PCSX2 this
 - `translations/ps2_only_translations.tsv`: English lines for PS2-only dialogue.
 - `translations/pc_leftover_translations.tsv`: Cleaned English lines for PC records that still had Japanese text.
 - `translations/equipment_variant_translations.tsv`: English descriptions for the 40 unique alternate equipment descriptions used by `EQUIPMENTINFO01` to `EQUIPMENTINFO04`.
+- `translations/config_names.tsv`: English character names for the PS2 `CONFIG.BMP` voice list, mapped to their positions and Japanese names.
 
 ## Windows build steps (PowerShell)
 
@@ -174,7 +182,7 @@ $env:BALDR_PC_WAZ = "$env:BALDR_PC\Dat\Waza"
 $env:ISO_SRC = 'C:\path\to\BaldrForceEXE.iso'
 ```
 
-Copy your PC English patch folder to `C:\bfpatch\pcpatch` so it contains `BaldrForceSE\Script.pac`, `BaldrForceSE\Table.pac`, and `BaldrForceSE\Dat\Waza\TOORU.WAZ`.
+Copy your PC English patch folder to `C:\bfpatch\pcpatch` so it contains `BaldrForceSE\Script.pac`, `BaldrForceSE\Table.pac`, `BaldrForceSE\BMP_adv.pac`, and `BaldrForceSE\Dat\Waza\TOORU.WAZ`.
 
 Keep these environment variables in the same PowerShell window for all steps.
 
@@ -198,18 +206,20 @@ If 7-Zip is installed in a different place, change the `7z.exe` path in the comm
 python tools\unpack_pac.py "$env:BALDR_PC\Script.pac" "$env:BF_WORK\bfpc\bins"
 python tools\extract_pc_text.py
 python tools\unpack_pac.py "$env:BALDR_PC\Table.pac" "$env:BF_WORK\bfpc\table"
+python tools\unpack_pac.py "$env:BALDR_PC\BMP_adv.pac" "$env:BF_WORK\bfpc\bmp_adv"
 Copy-Item translations\*.tsv "$env:BF_WORK\bfpc\"
 ```
 
-### 4. Patch the scripts and interface data
+### 4. Patch the scripts, interface data, and UI textures
 
 ```powershell
 python tools\port_pc_text.py
 python tools\port_interface.py
+python tools\port_ui_textures.py
 python tools\repack_patch.py
 ```
 
-`port_interface.py` reads `TOORU.WAZ` from `BALDR_PC_WAZ`.
+`port_interface.py` reads `TOORU.WAZ` from `BALDR_PC_WAZ`. `port_ui_textures.py` reads `SoundMode.bmp` from `$env:BF_WORK\bfpc\bmp_adv` and `config_names.tsv` from `$env:BF_WORK\bfpc`.
 
 ### 5. Write the patch into a copy of the ISO
 

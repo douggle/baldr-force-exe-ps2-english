@@ -27,6 +27,14 @@ def parse_hed(i):
     return b, off, size, rsize
 
 
+max_alloc_end = 0
+for i in range(len(nam) // 32):
+    if not nam[i * 32:(i + 1) * 32].split(b'\0', 1)[0]:
+        continue
+    _, o, _, rs = parse_hed(i)
+    max_alloc_end = max(max_alloc_end, o + rs)
+next_free = (max_alloc_end + 0x7FF) & ~0x7FF
+
 changes = []
 targets = sorted(glob.glob(os.path.join(WORK, 'bfps2', 'patched_scripts', '*.BIN'))) + sorted(glob.glob(os.path.join(WORK, 'bfps2', 'patched_data', '*')))
 for path in targets:
@@ -34,24 +42,35 @@ for path in targets:
     idx = name_to_idx[name]
     b, off, size, rsize = parse_hed(idx)
     new = open(path, 'rb').read()
-    assert len(new) <= rsize, (name, len(new), rsize)
     old = open(os.path.join(UNPACKED, name), 'rb').read()
     assert len(old) == size and mrg[off:off + size] == old, (name, idx, off, size)
-    mrg[off:off + len(new)] = new
-    start = off + len(new)
-    end = off + rsize
-    if start < end:
-        pad = bytearray(end - start)
-        for p in range(start, end):
-            if p % 16 == 0:
-                pad[p - start] = 0x0C
-        mrg[start:end] = pad
     ofs_low, ofs_high, size_sect, size_low = struct.unpack('<HHHH', b)
     size_low_new = len(new) & 0xFFFF
     size_sect_new = len(new) // 0x800 if size_low_new == 0 else len(new) // 0x800 + 1
-    assert size_sect_new <= size_sect
-    struct.pack_into('<HHHH', hed, idx * 8, ofs_low, ofs_high, size_sect_new, size_low_new)
-    changes.append({'name': name, 'idx': idx, 'offset': off, 'old_size': len(old), 'new_size': len(new), 'rsize': rsize})
+    if len(new) <= rsize:
+        mrg[off:off + len(new)] = new
+        start = off + len(new)
+        end = off + rsize
+        if start < end:
+            pad = bytearray(end - start)
+            for p in range(start, end):
+                if p % 16 == 0:
+                    pad[p - start] = 0x0C
+            mrg[start:end] = pad
+        assert size_sect_new <= size_sect
+        struct.pack_into('<HHHH', hed, idx * 8, ofs_low, ofs_high, size_sect_new, size_low_new)
+        new_off = off
+    else:
+        new_off = next_free
+        new_rsize = size_sect_new * 0x800
+        assert new_off + new_rsize <= len(mrg), (name, new_off, new_rsize, len(mrg))
+        mrg[new_off:new_off + len(new)] = new
+        if len(new) < new_rsize:
+            mrg[new_off + len(new):new_off + new_rsize] = b'\x00' * (new_rsize - len(new))
+        sector = new_off // 0x800
+        struct.pack_into('<HHHH', hed, idx * 8, sector & 0xFFFF, (sector >> 16) << 12, size_sect_new, size_low_new)
+        next_free = new_off + new_rsize
+    changes.append({'name': name, 'idx': idx, 'offset': new_off, 'old_offset': off, 'old_size': len(old), 'new_size': len(new), 'rsize': max(rsize, size_sect_new * 0x800)})
 
 open(f'{OUT}/ALLPAC.HED', 'wb').write(hed)
 open(f'{OUT}/ALLPAC.MRG', 'wb').write(mrg)
