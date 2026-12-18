@@ -38,7 +38,8 @@ def main(directory):
                 if any(ord(c) > 127 for c in s):
                     non_ascii.append((os.path.basename(path), hex(pos), s[:80]))
                 limit = 38 if '@f' in s else 43
-                for line in TAG_RE.sub('', s).split('@n'):
+                visible = TAG_RE.sub('', s.replace('@n', '\n'))
+                for line in visible.split('\n'):
                     if len(line) > limit:
                         too_wide.append((os.path.basename(path), hex(pos), len(line), line[:80]))
                 pos += 6 + length
