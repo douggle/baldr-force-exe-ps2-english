@@ -2,8 +2,9 @@
 """Extract readable Shift-JIS text from Baldr Force EXE (PS2) .BIN scripts and .DAT tables."""
 import os, re, struct, glob
 
-SRC = '/tmp/bfps2/arc/ALLPAC-unpacked'
-OUT = '/tmp/bfps2/text_out'
+WORK = os.environ.get('BF_WORK', '/tmp')
+SRC = os.path.join(WORK, 'bfps2', 'arc', 'ALLPAC-unpacked')
+OUT = os.path.join(WORK, 'bfps2', 'text_out')
 OS = os.path.join(OUT, 'scripts')
 OT = os.path.join(OUT, 'tables')
 for d in (OS, OT):

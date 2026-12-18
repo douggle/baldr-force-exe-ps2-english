@@ -2,11 +2,12 @@
 """Port translated PC interface data into PS2 data files (English text only)."""
 import os, re
 
-PC_TABLE = '/tmp/bfpc/table'
-PS_DIR = '/tmp/bfps2/arc/ALLPAC-unpacked'
-EQUIP_VARIANTS_TSV = '/tmp/bfpc/equipment_variant_translations.tsv'
-PC_WAZ = os.environ.get('BALDR_PC_WAZ', '/tmp/pcpatch/BaldrForceSE/Dat/Waza')
-OUT = '/tmp/bfps2/patched_data'
+WORK = os.environ.get('BF_WORK', '/tmp')
+PC_TABLE = os.path.join(WORK, 'bfpc', 'table')
+PS_DIR = os.path.join(WORK, 'bfps2', 'arc', 'ALLPAC-unpacked')
+EQUIP_VARIANTS_TSV = os.path.join(WORK, 'bfpc', 'equipment_variant_translations.tsv')
+PC_WAZ = os.environ.get('BALDR_PC_WAZ', os.path.join(WORK, 'pcpatch', 'BaldrForceSE', 'Dat', 'Waza'))
+OUT = os.path.join(WORK, 'bfps2', 'patched_data')
 os.makedirs(OUT, exist_ok=True)
 
 

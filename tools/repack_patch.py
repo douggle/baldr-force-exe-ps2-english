@@ -2,9 +2,10 @@
 """Repack patched scripts and patched interface data into ALLPAC.MRG/HED."""
 import struct, os, glob, json
 
-ISO = '/tmp/bfps2/iso'
-OUT = '/tmp/bfps2/patched'
-UNPACKED = '/tmp/bfps2/arc/ALLPAC-unpacked'
+WORK = os.environ.get('BF_WORK', '/tmp')
+ISO = os.path.join(WORK, 'bfps2', 'iso')
+OUT = os.path.join(WORK, 'bfps2', 'patched')
+UNPACKED = os.path.join(WORK, 'bfps2', 'arc', 'ALLPAC-unpacked')
 os.makedirs(OUT, exist_ok=True)
 hed = bytearray(open(f'{ISO}/ALLPAC.HED', 'rb').read())
 nam = open(f'{ISO}/ALLPAC.NAM', 'rb').read()
@@ -27,7 +28,7 @@ def parse_hed(i):
 
 
 changes = []
-targets = sorted(glob.glob('/tmp/bfps2/patched_scripts/*.BIN')) + sorted(glob.glob('/tmp/bfps2/patched_data/*'))
+targets = sorted(glob.glob(os.path.join(WORK, 'bfps2', 'patched_scripts', '*.BIN'))) + sorted(glob.glob(os.path.join(WORK, 'bfps2', 'patched_data', '*')))
 for path in targets:
     name = os.path.basename(path)
     idx = name_to_idx[name]
@@ -54,6 +55,6 @@ for path in targets:
 
 open(f'{OUT}/ALLPAC.HED', 'wb').write(hed)
 open(f'{OUT}/ALLPAC.MRG', 'wb').write(mrg)
-json.dump(changes, open('/tmp/bfps2/repack_changes.json', 'w'), indent=1)
+json.dump(changes, open(os.path.join(WORK, 'bfps2', 'repack_changes.json'), 'w'), indent=1)
 print('Repacked', len(changes), 'files; HED', len(hed), 'MRG', len(mrg))
 print('Largest used slots:', sorted(changes, key=lambda c: -(c['new_size'] - c['old_size']))[:3])

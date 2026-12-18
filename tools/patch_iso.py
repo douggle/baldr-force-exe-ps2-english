@@ -8,8 +8,9 @@ import os, shutil, sys
 
 HED_OFFSET = 1709123 * 2048
 MRG_OFFSET = 1709165 * 2048
-HED_PATH = '/tmp/bfps2/patched/ALLPAC.HED'
-MRG_PATH = '/tmp/bfps2/patched/ALLPAC.MRG'
+WORK = os.environ.get('BF_WORK', '/tmp')
+HED_PATH = os.path.join(WORK, 'bfps2', 'patched', 'ALLPAC.HED')
+MRG_PATH = os.path.join(WORK, 'bfps2', 'patched', 'ALLPAC.MRG')
 
 
 def main(src, dst):

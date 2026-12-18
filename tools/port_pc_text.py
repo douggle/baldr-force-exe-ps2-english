@@ -7,12 +7,13 @@ PS2-only extra lines are translated in /tmp/bfpc/ps2_only_translations.tsv.
 """
 import csv, os, re, struct, glob, sys, json, difflib
 
-PS2_DIR = '/tmp/bfps2/arc/ALLPAC-unpacked'
-PS2_TSV = '/tmp/bfps2/text_out/scripts.tsv'
-PC_TSV = '/tmp/bfpc/text/scripts.tsv'
-ONLY_TSV = '/tmp/bfpc/ps2_only_translations.tsv'
-LEFTOVER_TSV = '/tmp/bfpc/pc_leftover_translations.tsv'
-OUT_DIR = '/tmp/bfps2/patched_scripts'
+WORK = os.environ.get('BF_WORK', '/tmp')
+PS2_DIR = os.path.join(WORK, 'bfps2', 'arc', 'ALLPAC-unpacked')
+PS2_TSV = os.path.join(WORK, 'bfps2', 'text_out', 'scripts.tsv')
+PC_TSV = os.path.join(WORK, 'bfpc', 'text', 'scripts.tsv')
+ONLY_TSV = os.path.join(WORK, 'bfpc', 'ps2_only_translations.tsv')
+LEFTOVER_TSV = os.path.join(WORK, 'bfpc', 'pc_leftover_translations.tsv')
+OUT_DIR = os.path.join(WORK, 'bfps2', 'patched_scripts')
 
 CTRL_RE = re.compile(
     r'@(?:v[0-9A-Za-z]+|f[0-9A-Fa-f]+|m[0-9]+|a[0-9]*|t[0-9]+|u[0-9]+|x[0-9]+|q[0-9]+|s[0-9]+|'
@@ -514,7 +515,7 @@ def main():
         path = os.path.join(PS2_DIR, q[0]['script'])
         out = patch_script(path, q, new_raws, report)
         open(os.path.join(OUT_DIR, os.path.basename(path)), 'wb').write(out)
-    json.dump(report, open('/tmp/bfps2/port_report.json', 'w'), indent=1)
+    json.dump(report, open(os.path.join(WORK, 'bfps2', 'port_report.json'), 'w'), indent=1)
     print('Patched scripts:', len(report), 'missing PC:', missing)
     print('Tag-reconciled messages:', tag_total, 'PS2-only translated lines used:', extras_used)
     print('Old total bytes:', sum(r['old_size'] for r in report), 'new:', sum(r['new_size'] for r in report))

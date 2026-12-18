@@ -151,6 +151,92 @@ Press **F9** for the software renderer if the title menu is black. In PCSX2 this
 - `translations/pc_leftover_translations.tsv`: Cleaned English lines for PC records that still had Japanese text.
 - `translations/equipment_variant_translations.tsv`: English descriptions for the 40 unique alternate equipment descriptions used by `EQUIPMENTINFO01` to `EQUIPMENTINFO04`.
 
+## Windows build steps (PowerShell)
+
+The same Python tools work on Windows. The scripts read the work-folder path from the `BF_WORK` environment variable. On Linux `BF_WORK` defaults to `/tmp`; on Windows set it to a folder such as `C:\bfpatch`.
+
+### Windows requirements
+
+- Python 3 from [python.org](https://www.python.org/downloads/). During install, check **Add python.exe to PATH**.
+- 7-Zip from [7-zip.org](https://www.7-zip.org/).
+- PCSX2 for testing.
+- About 9 GB free on the drive that holds `C:\bfpatch`.
+- Your own PS2 ISO and your own PC English patch folder.
+
+Use a path without spaces when possible. Keep `C:\bfpatch` on the same drive as your ISO if you can.
+
+### 1. Open PowerShell and set the paths
+
+```powershell
+$env:BF_WORK = 'C:\bfpatch'
+$env:BALDR_PC = 'C:\bfpatch\pcpatch\BaldrForceSE'
+$env:BALDR_PC_WAZ = "$env:BALDR_PC\Dat\Waza"
+$env:ISO_SRC = 'C:\path\to\BaldrForceEXE.iso'
+```
+
+Copy your PC English patch folder to `C:\bfpatch\pcpatch` so it contains `BaldrForceSE\Script.pac`, `BaldrForceSE\Table.pac`, and `BaldrForceSE\Dat\Waza\TOORU.WAZ`.
+
+Keep these environment variables in the same PowerShell window for all steps.
+
+### 2. Make the work folders and extract the ISO
+
+```powershell
+New-Item -ItemType Directory -Force -Path `
+  "$env:BF_WORK\bfps2\iso", `
+  "$env:BF_WORK\bfps2\arc\ALLPAC-unpacked", `
+  "$env:BF_WORK\bfpc" | Out-Null
+& 'C:\Program Files\7-Zip\7z.exe' x -y "-o$env:BF_WORK\bfps2\iso" $env:ISO_SRC
+python tools\extract_allpac.py "$env:BF_WORK\bfps2\iso" "$env:BF_WORK\bfps2\arc\ALLPAC-unpacked"
+python tools\extract_text.py
+```
+
+If 7-Zip is installed in a different place, change the `7z.exe` path in the command.
+
+### 3. Unpack the PC files and extract PC English text
+
+```powershell
+python tools\unpack_pac.py "$env:BALDR_PC\Script.pac" "$env:BF_WORK\bfpc\bins"
+python tools\extract_pc_text.py
+python tools\unpack_pac.py "$env:BALDR_PC\Table.pac" "$env:BF_WORK\bfpc\table"
+Copy-Item translations\*.tsv "$env:BF_WORK\bfpc\"
+```
+
+### 4. Patch the scripts and interface data
+
+```powershell
+python tools\port_pc_text.py
+python tools\port_interface.py
+python tools\repack_patch.py
+```
+
+`port_interface.py` reads `TOORU.WAZ` from `BALDR_PC_WAZ`.
+
+### 5. Write the patch into a copy of the ISO
+
+```powershell
+python tools\patch_iso.py $env:ISO_SRC "$env:BF_WORK\bfps2\patched.iso"
+```
+
+The original ISO is not changed. Keep it safe.
+
+### 6. Check the result
+
+```powershell
+python tools\check_scripts.py
+```
+
+Expected result:
+
+```text
+Checked text records: 28068
+Non-ASCII text records: 0
+Lines over width limit: 0
+```
+
+### 7. Test in PCSX2
+
+Open PCSX2 and boot `C:\bfpatch\bfps2\patched.iso`. Press **F9** for the software renderer if the title menu is black, or set `Settings > Graphics > Renderer` to `Software`.
+
 ## Notes
 
 - The PC base `EquipmentInfo.DAT` descriptions are reused where an alternate PS2 set has the same Japanese text. Only the 40 changed descriptions are translated in the variant TSV.

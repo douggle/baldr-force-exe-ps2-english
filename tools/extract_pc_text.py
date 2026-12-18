@@ -6,10 +6,11 @@ import struct
 import glob
 from collections import Counter
 
-SRC = '/tmp/bfpc/bins'
-OUT = '/tmp/bfpc/text'
+WORK = os.environ.get('BF_WORK', '/tmp')
+SRC = os.path.join(WORK, 'bfpc', 'bins')
+OUT = os.path.join(WORK, 'bfpc', 'text')
 SCRIPTS_OUT = os.path.join(OUT, 'scripts')
-PS2_TSV = '/tmp/bfps2/text_out/scripts.tsv'
+PS2_TSV = os.path.join(WORK, 'bfps2', 'text_out', 'scripts.tsv')
 
 RUBY_RE = re.compile(r'@r([^@]*)@([^@]*)@')
 TAG_RE = re.compile(r'@(?:v[0-9A-Za-z]+|f[0-9A-Za-z]+|[A-Za-z]+\d*)?')

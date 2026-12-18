@@ -56,5 +56,5 @@ def main(directory):
 
 
 if __name__ == '__main__':
-    directory = sys.argv[1] if len(sys.argv) > 1 else '/tmp/bfps2/patched_scripts'
+    directory = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.environ.get('BF_WORK', '/tmp'), 'bfps2', 'patched_scripts')
     raise SystemExit(main(directory))
