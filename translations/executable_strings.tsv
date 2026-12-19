@@ -1,0 +1,662 @@
+# English strings for the PS2 executable SLPM_659.04
+# line	offset	byte_len	japanese	english
+3	0x2ad430	36	ＳＥロードしてないのに消そうとした。	Tried to erase unloaded SE.
+4	0x2ad848	37	BGM情報テーブルの初期化に失敗しました	Failed to init BGM table
+5	0x2ad880	44	スクリプト情報テーブルの初期化に失敗しました	Failed to init script table
+6	0x2ad8c0	36	CG情報テーブルの初期化に失敗しました	Failed to init CG table
+7	0x2ad8f8	44	ビジュアル情報テーブルの初期化に失敗しました	Failed to init visual table
+8	0x2ad938	40	シーン情報テーブルの初期化に失敗しました	Failed to init scene table
+9	0x2ad990	44	立ちキャラ情報テーブルの初期化に失敗しました	Failed to init character table
+10	0x2ad9d8	42	章フロー情報テーブルの初期化に失敗しました	Failed to init chapter flow table
+11	0x2ada18	40	フロー情報テーブルの初期化に失敗しました	Failed to init flow table
+12	0x2ada58	38	アイテムテーブルの初期化に失敗しました	Failed to init item table
+13	0x2adbf8	18	【ダイブポイント】	[DIVE POINT]
+14	0x2adc58	26	『%s』の開発が完了しました	Finished developing '%s'
+15	0x2add50	16	セーブしますか？	Save?
+16	0x2add68	30	ｼｽﾃﾑﾃﾞｰﾀをセーブしますか？　　	Save system data?  
+17	0x2add90	22	『%s』を手に入れました	Got '%s'
+18	0x2ae3b0	4	変換	Convert
+19	0x2ae3b8	6	無変換	No convert
+20	0x2ae3c8	8	Ⅰボタン	Button I
+21	0x2ae3d8	8	Ⅱボタン	Button II
+22	0x2ae3e8	8	Ⅲボタン	Button III
+23	0x2ae3f8	10	Ｒ１ボタン	Button R1
+24	0x2ae408	8	Ⅳボタン	Button IV
+25	0x2ae418	10	Ｌ１ボタン	Button L1
+26	0x2ae428	10	Ｌ２ボタン	Button L2
+27	0x2ae438	10	Ｒ２ボタン	Button R2
+28	0x2ae458	8	Ａボタン	Button A
+29	0x2ae468	8	Ｂボタン	Button B
+30	0x2ae478	8	Ｃボタン	Button C
+31	0x2ae488	8	Ｘボタン	Button X
+32	0x2ae498	8	Ｙボタン	Button Y
+33	0x2ae4a8	8	Ｚボタン	Button Z
+34	0x2ae4c0	6	みのり	Minori
+35	0x2ae4c8	4	彩音	Ayane
+36	0x2ae4d0	4	月菜	Tsukina
+37	0x2ae4d8	6	リャン	Liang
+38	0x2ae4e0	8	バチェラ	Bachelor
+39	0x2ae4f8	4	玲佳	Reika
+40	0x2ae500	10	クーウォン	Ku Wong
+41	0x2ae510	6	ゲンハ	Genha
+42	0x2ae518	6	八木澤	Yagi
+43	0x2ae520	4	権堂	Gondou
+44	0x2ae528	6	カイラ	Kaira
+45	0x2ae530	4	洋介	Yousuke
+46	0x2ae538	6	あきら	Akira
+47	0x2ae540	4	優哉	Yuuya
+48	0x2ae548	6	その他	Other
+49	0x2ae578	16	音量設定を初期化	Reset volume settings
+50	0x2ae5a0	4	無し	None
+51	0x2ae5c0	12	画面縦サイズ	Vertical size
+52	0x2ae5d0	6	４４８	448
+53	0x2ae5d8	6	４３２	432
+54	0x2ae5e0	6	４１６	416
+55	0x2ae5e8	12	画面表示位置	Screen position
+56	0x2ae618	16	画面設定を初期化	Reset display settings
+57	0x2ae630	6	難易度	Level
+58	0x2ae638	8	ＥＡＳＹ	EASY
+59	0x2ae648	12	ＮＯＲＭＡＬ	NORMAL
+60	0x2ae658	8	ＨＡＲＤ	HARD
+61	0x2ae688	14	既読ﾒｯｾｰｼﾞのみ	Skip read only
+62	0x2ae6a8	4	低速	Slow
+63	0x2ae6b0	4	通常	Normal
+64	0x2ae6b8	4	高速	Fast
+65	0x2ae6c0	4	瞬間	Instant
+66	0x2ae6d8	14	句読点ウェイト	Punct. wait
+67	0x2ae6e8	4	ＯＮ	ON
+68	0x2ae6f0	6	ＯＦＦ	OFF
+69	0x2ae708	12	ヘルプチップ	Help tips
+70	0x2ae718	12	戦闘中のﾎﾞｲｽ	Battle voices
+71	0x2ae728	12	ﾏｯﾌﾟ透過処理	Map fade
+72	0x2ae738	4	振動	Vibrate
+73	0x2ae740	14	ゲームスピード	Game speed
+74	0x2ae750	6	超低速	Slowest
+75	0x2ae758	20	システム設定を初期化	Reset system settings
+76	0x2ae7a8	16	操作設定を初期化	Reset controls
+77	0x2ae7c0	20	文字の色設定を初期化	Reset text colors
+78	0x2ae808	10	全てＯＦＦ	All OFF
+79	0x2ae858	57	使用するボタンを押してください(STARTボタンでキャンセル)　	Press a button to assign (START cancels) 
+80	0x2ae898	30	配色をデフォルトに戻しますか？	Reset colors to default?
+81	0x2aeb18	21	BGMの音量を変更します	Change BGM volume
+82	0x2aeb30	22	音声の音量を変更します	Change voice volume
+83	0x2aeb48	24	効果音の音量を変更します	Change SE volume
+84	0x2aeb68	22	音量設定を初期化します	Reset volume settings
+85	0x2aeb80	29	フリッカフィルタをOFFにします	Set flicker filter to OFF
+86	0x2aeba0	28	フリッカフィルタを弱にします	Set flicker filter to weak
+87	0x2aebc0	28	フリッカフィルタを中にします	Set flicker filter to medium
+88	0x2aebe0	28	フリッカフィルタを強にします	Set flicker filter to strong
+89	0x2aec00	26	画面の高さを448dotにします	Set height to 448 dots
+90	0x2aec20	26	画面の高さを432dotにします	Set height to 432 dots
+91	0x2aec40	26	画面の高さを416dotにします	Set height to 416 dots
+92	0x2aec60	30	画面の表示位置を上にずらします	Move screen up
+93	0x2aec80	30	画面の表示位置を左にずらします	Move screen left
+94	0x2aeca0	30	画面の表示位置を右にずらします	Move screen right
+95	0x2aecc0	30	画面の表示位置を下にずらします	Move screen down
+96	0x2aece0	22	画面設定を初期化します	Reset display settings
+97	0x2aecf8	34	ゲームの難易度をかなり易しくします	Make game much easier
+98	0x2aed20	28	ゲームの難易度を易しくします	Make game easier
+99	0x2aed40	28	ゲームの難易度を普通にします	Set game to normal
+100	0x2aed60	28	ゲームの難易度を難しくします	Make game harder
+101	0x2aed80	44	全てのメッセージをスキップできるようにします	Allow skip of all messages
+102	0x2aedb0	44	既読メッセージのみスキップできるようにします	Skip only read messages
+103	0x2aede0	34	メッセージの表示速度を低速にします	Set message speed to slow
+104	0x2aee08	34	メッセージの表示速度を通常にします	Set message speed to normal
+105	0x2aee30	34	メッセージの表示速度を高速にします	Set message speed to fast
+106	0x2aee58	34	メッセージの表示速度を瞬時にします	Set message speed to instant
+107	0x2aee80	31	ｵｰﾄﾓｰﾄﾞのスピードを低速にします	Set auto-mode speed to slow
+108	0x2aeea0	31	ｵｰﾄﾓｰﾄﾞのスピードを通常にします	Set auto-mode speed to normal
+109	0x2aeec0	31	ｵｰﾄﾓｰﾄﾞのスピードを高速にします	Set auto-mode speed to fast
+110	0x2aeee0	31	ｵｰﾄﾓｰﾄﾞのスピードを瞬時にします	Set auto-mode speed to instant
+111	0x2aef00	48	句読点でメッセージのウェイトをかけるようにします	Pause at punctuation marks
+112	0x2aef38	50	句読点でメッセージのウェイトをかけないようにします	Do not pause at punctuation
+113	0x2aef70	36	画面フェード処理の速度を低速にします	Set fade speed to slow
+114	0x2aef98	36	画面フェード処理の速度を通常にします	Set fade speed to normal
+115	0x2aefc0	36	画面フェード処理の速度を高速にします	Set fade speed to fast
+116	0x2aefe8	24	ヘルプチップを表示します	Show help tips
+117	0x2af008	28	ヘルプチップを非表示にします	Hide help tips
+118	0x2af028	32	戦闘中の音声を鳴らすようにします	Enable battle voices
+119	0x2af050	36	戦闘中の音声を鳴らさないようにします	Disable battle voices
+120	0x2af078	30	マップの透過処理を有効にします	Enable map transparency
+121	0x2af098	30	マップの透過処理を無効にします	Disable map transparency
+122	0x2af0b8	16	振動をONにします	Turn vibration ON
+123	0x2af0d0	17	振動をOFFにします	Turn vibration OFF
+124	0x2af0e8	27	ゲームスピードを1/2にします	Set game speed to 1/2
+125	0x2af108	27	ゲームスピードを2/3にします	Set game speed to 2/3
+126	0x2af128	28	ゲームスピードを通常にします	Set game speed to normal
+127	0x2af148	26	ゲームスピードを倍にします	Set game speed to double
+128	0x2af168	26	システム設定を初期化します	Reset system settings
+129	0x2af188	36	Ａボタンに使用するボタンを設定します	Assign button for A
+130	0x2af1b0	36	Ｂボタンに使用するボタンを設定します	Assign button for B
+131	0x2af1d8	36	Ｃボタンに使用するボタンを設定します	Assign button for C
+132	0x2af200	50	ショートダッシュボタンに使用するボタンを設定します	Assign short dash button
+133	0x2af238	46	フォースクラッシュに使用するボタンを設定します	Assign force crash button
+134	0x2af268	22	操作設定を初期化します	Reset controls
+135	0x2af280	38	透のメッセージの赤色の輝度を調整します	Adjust red brightness: Tohru
+136	0x2af2a8	38	透のメッセージの緑色の輝度を調整します	Adjust green brightness: Tohru
+137	0x2af2d0	38	透のメッセージの青色の輝度を調整します	Adjust blue brightness: Tohru
+138	0x2af2f8	42	みのりのメッセージの赤色の輝度を調整します	Adjust red brightness: Minori
+139	0x2af328	42	みのりのメッセージの緑色の輝度を調整します	Adjust green brightness: Minori
+140	0x2af358	42	みのりのメッセージの青色の輝度を調整します	Adjust blue brightness: Minori
+141	0x2af388	40	彩音のメッセージの赤色の輝度を調整します	Adjust red brightness: Ayane
+142	0x2af3b8	40	彩音のメッセージの緑色の輝度を調整します	Adjust green brightness: Ayane
+143	0x2af3e8	40	彩音のメッセージの青色の輝度を調整します	Adjust blue brightness: Ayane
+144	0x2af418	40	月菜のメッセージの赤色の輝度を調整します	Adjust red brightness: Tsukina
+145	0x2af448	40	月菜のメッセージの緑色の輝度を調整します	Adjust green brightness: Tsukina
+146	0x2af478	40	月菜のメッセージの青色の輝度を調整します	Adjust blue brightness: Tsukina
+147	0x2af4a8	42	リャンのメッセージの赤色の輝度を調整します	Adjust red brightness: Liang
+148	0x2af4d8	42	リャンのメッセージの緑色の輝度を調整します	Adjust green brightness: Liang
+149	0x2af508	42	リャンのメッセージの青色の輝度を調整します	Adjust blue brightness: Liang
+150	0x2af538	44	バチェラのメッセージの赤色の輝度を調整します	Adjust red brightness: Bachelor
+151	0x2af568	44	バチェラのメッセージの緑色の輝度を調整します	Adjust green brightness: Bachelor
+152	0x2af598	44	バチェラのメッセージの青色の輝度を調整します	Adjust blue brightness: Bachelor
+153	0x2af5c8	38	憐のメッセージの赤色の輝度を調整します	Adjust red brightness: Renn
+154	0x2af5f0	38	憐のメッセージの緑色の輝度を調整します	Adjust green brightness: Renn
+155	0x2af618	38	憐のメッセージの青色の輝度を調整します	Adjust blue brightness: Renn
+157	0x2af660	36	透の音声の再生・非再生を切り替えます	Toggle Tohru voice on/off
+158	0x2af688	40	みのりの音声の再生・非再生を切り替えます	Toggle Minori voice on/off
+159	0x2af6b8	38	彩音の音声の再生・非再生を切り替えます	Toggle Ayane voice on/off
+160	0x2af6e0	38	月菜の音声の再生・非再生を切り替えます	Toggle Tsukina voice on/off
+161	0x2af708	40	リャンの音声の再生・非再生を切り替えます	Toggle Liang voice on/off
+162	0x2af738	42	バチェラの音声の再生・非再生を切り替えます	Toggle Bachelor voice on/off
+163	0x2af768	36	憐の音声の再生・非再生を切り替えます	Toggle Renn voice on/off
+164	0x2af790	38	玲佳の音声の再生・非再生を切り替えます	Toggle Reika voice on/off
+165	0x2af7b8	44	クーウォンの音声の再生・非再生を切り替えます	Toggle Ku Wong voice on/off
+166	0x2af7e8	40	ゲンハの音声の再生・非再生を切り替えます	Toggle Genha voice on/off
+167	0x2af818	40	八木澤の音声の再生・非再生を切り替えます	Toggle Yagisawa voice on/off
+168	0x2af848	38	権堂の音声の再生・非再生を切り替えます	Toggle Gondou voice on/off
+169	0x2af870	40	カイラの音声の再生・非再生を切り替えます	Toggle Kaira voice on/off
+170	0x2af8a0	38	洋介の音声の再生・非再生を切り替えます	Toggle Yousuke voice on/off
+171	0x2af8c8	40	あきらの音声の再生・非再生を切り替えます	Toggle Akira voice on/off
+172	0x2af8f8	38	優哉の音声の再生・非再生を切り替えます	Toggle Yuuya voice on/off
+173	0x2af920	40	その他の音声の再生・非再生を切り替えます	Toggle Other voice on/off
+174	0x2af950	40	全ての音声を再生します（リニューアル版）	Play all voices (Renewal)
+175	0x2af980	38	全ての音声を再生します（オリジナル版）	Play all voices (Original)
+176	0x2af9a8	26	全ての音声を非再生にします	Mute all voices
+177	0x2af9c8	22	ぷちみのりを使用します	Use Mini Minori
+178	0x2af9e0	20	ぷち彩音を使用します	Use Mini Ayane
+179	0x2af9f8	20	ぷち月菜を使用します	Use Mini Tsukina
+180	0x2afa10	22	ぷちリャンを使用します	Use Mini Liang
+181	0x2afa28	24	ぷちバチェラを使用します	Use Mini Bachelor
+182	0x2afa48	18	ぷち憐を使用します	Use Mini Renn
+183	0x2afa60	52	サバイバルモードをタイムアタックモードに切り替えます	Switch Survival to Time Attack
+184	0x2afa98	42	ハイパーモードの使用・未使用を切り替えます	Toggle Hyper Mode on/off
+185	0x2afac8	44	グッドパートナーの使用・未使用を切り替えます	Toggle Good Partner on/off
+186	0x2afaf8	44	バッドパートナーの使用・未使用を切り替えます	Toggle Bad Partner on/off
+187	0x2afb28	26	みのりの贈り物を使用します	Use Minori's Gift
+188	0x2afb48	24	彩音の贈り物を使用します	Use Ayane's Gift
+189	0x2afb68	24	月菜の贈り物を使用します	Use Tsukina's Gift
+190	0x2afb88	60	リャンの贈り物を使用します(タイトル画面に戻ると反映されます)	Use Liang's Gift (title screen)
+191	0x2afbc8	62	バチェラの贈り物を使用します(タイトル画面に戻ると反映されます)	Use Bachelor's Gift (title screen)
+192	0x2afc08	22	憐の贈り物を使用します	Use Renn's Gift
+193	0x2afc48	10	ヒント＞%s	Hint > %s
+194	0x2afc58	16	？？？？？？？？	????????
+195	0x2afc70	6	未取得	Not owned
+196	0x2b00d8	42	データベーステーブルの初期化に失敗しました	Failed to init database table
+197	0x2b0158	4	終了	Exit
+198	0x2b2528	24	この兵器を開発しますか？	Develop this weapon?
+199	0x2b2588	7	装備%2d	Eq%2d
+200	0x2b26d8	30	ｼｽﾃﾑﾃﾞｰﾀをセーブしますか？　　	Save system data?  
+201	0x2b2750	22	タイトルへ戻りますか？	Return to title?
+202	0x2b2768	26	シーンモードへ戻りますか？	Return to Scene Mode?
+203	0x2b2a28	34	ウィンドウを閉じて画面を表示します	Close window and show screen
+204	0x2b2a50	24	メッセージを早送りします	Fast-forward message
+205	0x2b2a70	26	シナリオマップを表示します	Show scenario map
+206	0x2b2a90	20	過去ログを表示します	Show message log
+207	0x2b2aa8	28	保存したデータを読み込みます	Load saved data
+208	0x2b2ac8	24	現在のデータを保存します	Save current data
+209	0x2b2ae8	26	オプションの設定を行います	Open options
+210	0x2b2b08	34	ゲームを終了してタイトルに戻ります	Quit game to title
+211	0x2b2b30	18	メニューを閉じます	Close menu
+212	0x2b2b48	34	メニューを閉じてダイブに移行します	Close menu and dive
+213	0x2b2b70	26	兵器の装備と開発を行います	Equip and develop weapons
+214	0x2b2b90	28	シュミクラムの練習を行います	Practice with Shmicram
+215	0x2b2bb0	16	情報を閲覧します	View information
+216	0x2b2bc8	22	シーンモードへ戻ります	Return to Scene Mode
+217	0x2b2be0	28	サバイバルモードを開始します	Start Survival Mode
+218	0x2b2c00	28	サバイバルモードを再開します	Resume Survival Mode
+219	0x2b2c20	16	戦歴を閲覧します	Battle record
+220	0x2b2c38	26	リプレイデータを再生します	Play replay data
+221	0x2b2c58	20	戦闘前から再開します	Resume before battle
+222	0x2b2c70	28	ダイブポイントから再開します	Resume from Dive Point
+223	0x2b2ce0	18	メニューを開きます	Open menu
+224	0x2b2cf8	22	地獄モードを開始します	Start Hell Mode
+225	0x2b2d10	32	タイムアタックモードを開始します	Start Time Attack
+228	0x2b5848	99	メモリーカード（ＰＳ２）をチェックしています。^メモリーカード（ＰＳ２）を抜き差ししないでください。	Checking Memory Card (PS2).^Do not remove or insert Memory Card (PS2).
+229	0x2b58b0	73	メモリーカード差込口１にメモリーカード（ＰＳ２）がセットされて^いません。	No Memory Card (PS2) in slot 1.
+230	0x2b5900	87	セーブデータがありません。^セーブデータのあるメモリーカード（ＰＳ２）を差してください。	No save data.^Insert a Memory Card (PS2) with save data.
+231	0x2b5958	122	メモリーカード差込口１のメモリーカード（ＰＳ２）の空き容量が^足りません。^セーブするには空き容量が２２２ＫＢ以上必要です。	Not enough free space on slot 1 Memory Card (PS2).^Save needs 222KB or more.
+232	0x2b59d8	79	メモリーカード差込口１のメモリーカード（ＰＳ２）がフォーマット^されていません。	Slot 1 Memory Card (PS2) is not formatted.
+233	0x2b5a28	28	フォーマットを実行しますか？	Format Memory Card?
+234	0x2b5a48	28	フォーマットに失敗しました。	Format failed.
+235	0x2b5a68	73	フォーマット中です。^メモリーカード（ＰＳ２）を抜き差ししないでください。	Formatting.^Do not remove or insert Memory Card (PS2).
+236	0x2b5ab8	22	セーブを続行しますか？	Continue saving?
+237	0x2b5ad0	22	ロードを続行しますか？	Continue loading?
+238	0x2b5ae8	81	セーブデータをロード中です。^メモリーカード（ＰＳ２）を抜き差ししないでください。	Loading save data.^Do not remove or insert Memory Card (PS2).
+239	0x2b5b40	81	セーブデータのロードに失敗しました。^セーブデータが破損している可能性があります。	Failed to load save data.^Save data may be corrupted.
+240	0x2b5b98	122	メモリーカード差込口１にメモリーカード（ＰＳ２）がセットされて^いません。^セーブするには空き容量が２２２ＫＢ以上必要です。	No Memory Card (PS2) in slot 1.^Save needs 222KB or more.
+241	0x2b5c18	103	フォーマットされていないメモリーカード（ＰＳ２）です。^セーブするには空き容量が２２２ＫＢ以上必要です。	Memory Card (PS2) is not formatted.^Save needs 222KB or more.
+242	0x2b5c80	122	メモリーカード差込口１のメモリーカード（ＰＳ２）の空き容量が足^りません。^セーブするには空き容量が２２２ＫＢ以上必要です。	Not enough free space on slot 1 Memory Card (PS2).^Save needs 222KB or more.
+243	0x2b5d00	22	このまま開始しますか？	Start as is?
+244	0x2b5d18	36	セーブデータのロードに成功しました。	Loaded save data.
+245	0x2b5d40	67	セーブ中です。^メモリーカード（ＰＳ２）を抜き差ししないでください。	Saving.^Do not remove or insert Memory Card (PS2).
+246	0x2b5d88	22	セーブが終了しました。	Save complete.
+247	0x2b5da0	22	セーブに失敗しました。	Save failed.
+248	0x2b5db8	38	システムデータのセーブに失敗しました。	Failed to save system data.
+249	0x2b5de0	32	システムデータをセーブしますか？	Save system data?
+250	0x2b5e08	16	ロードしますか？	Load?
+251	0x2b5e20	16	セーブしますか？	Save?
+252	0x2b5e38	16	上書きしますか？	Overwrite?
+253	0x2b5e50	28	システムデータがありません。	No system data.
+254	0x2b5e70	28	フォーマットに成功しました。	Format complete.
+255	0x2b5e90	32	システムデータをロードしますか？	Load system data?
+256	0x2b5eb8	83	システムデータをロード中です。^メモリーカード（ＰＳ２）を抜き差ししないでください。	Loading system data.^Do not remove or insert Memory Card (PS2).
+257	0x2b5f10	38	システムデータのロードに成功しました。	Loaded system data.
+258	0x2b5f38	83	システムデータのロードに失敗しました。^セーブデータが破損している可能性があります。	Failed to load system data.^Data may be corrupted.
+259	0x2b5f90	83	セーブデータのチェックに失敗しました。^セーブデータが破損している可能性があります。	Save data check failed.^Save data may be corrupted.
+260	0x2b6008	28	セーブをキャンセルしますか？	Cancel saving?
+261	0x2b6028	22	フォーマットしますか？	Format?
+262	0x2b6040	28	セーブをせずに終了しますか？	Exit without saving?
+263	0x2b6198	24	ファイルが破損しています	File is corrupted
+264	0x2b61b8	18	【ダイブポイント】	[DIVE POINT]
+265	0x2b61f0	18	【セーブポイント】	[SAVE POINT]
+266	0x2b6278	14	クリアした回数	Clear count
+267	0x2b6450	6	みのり	Minori
+268	0x2b6458	4	彩音	Ayane
+269	0x2b6460	4	月菜	Tsukina
+270	0x2b6468	6	リャン	Liang
+271	0x2b6470	8	バチェラ	Bachelor
+272	0x2b6488	4	玲佳	Reika
+273	0x2b6490	10	クーウォン	Ku Wong
+274	0x2b64a0	6	ゲンハ	Genha
+275	0x2b64a8	6	八木澤	Yagi
+276	0x2b64b0	4	権堂	Gondou
+277	0x2b64b8	6	カイラ	Kaira
+278	0x2b64c0	4	洋介	Yousuke
+279	0x2b64c8	6	あきら	Akira
+280	0x2b64d0	4	優哉	Yuuya
+281	0x2b64d8	6	？？？	???
+282	0x2b64e8	18	【ダイブポイント】	[DIVE POINT]
+283	0x2b6500	16	【%d周目クリア】	[Clear %d]
+284	0x2b6518	18	【セーブポイント】	[SAVE POINT]
+293	0x2b6928	4	入室	In
+294	0x2b6930	4	離脱	Exit
+295	0x2b6938	8	強制離脱	Kick Out
+296	0x2b6948	4	反転	Flip
+297	0x2b6950	4	吸収	Suck
+298	0x2b6958	4	移動	Move
+299	0x2b6978	8	ログイン	Login
+300	0x2b6988	10	ログアウト	Logout
+301	0x2b6998	8	アボート	Abort
+302	0x2b69a8	18	フリップ・フロップ	Flip-Flop
+303	0x2b69c0	8	ドレイン	Drain
+304	0x2b69d0	6	ムーブ	Move
+400	0x2b8a78	46	西洋式の甲冑をモチーフにしたフォルムのシュミク	Custom armor unit built
+401	0x2b8aa8	46	ラム。透と優哉がカスタマイズを繰り返して作り上	by Tohru and Yuuya.
+402	0x2b8ad8	46	げた完全オリジナル。装備する兵器によってその可	
+403	0x2b8b08	20	能性は無限に広がる。	
+404	0x2b8b28	46	優哉と同じシュミクラムだが、あきらは接近戦を好	Akira: close-range
+405	0x2b8b58	46	み、距離を詰めて打撃技を狙いにくる。独特の紛ら	fighter, tricky moves.
+406	0x2b8b88	46	わしいフットワークを駆使し、相手を混乱させる。	
+407	0x2b8bb8	46	遠距離戦は苦手で、あまり強力な攻撃はない。乱舞	
+408	0x2b8be8	38	系のフォースクラッシュを出す事がある。	
+409	0x2b8c10	46	あきらと同じシュミクラム。あきらと違い、優哉は	Yuuya: long-range sniper
+410	0x2b8c40	46	遠距離戦を好む。距離が離れるとスナイパーライフ	with homing missiles.
+411	0x2b8c70	46	ルで狙い撃ちしてくる。距離を詰められると単発の	
+412	0x2b8ca0	46	高性能追尾ミサイルを放つ。近距離戦は苦手で、自	
+413	0x2b8cd0	28	分から近づくことはまずない。	
+414	0x2b8cf0	46	多種多様なビット兵器を使いこなす独特のフォルム	Bit-armed unit with
+415	0x2b8d20	46	をしたシュミクラム。ビット兵器は本体とは別に攻	hard-to-dodge attacks.
+416	0x2b8d50	46	撃する上に時間差で攻撃するものもあり避けるのは	
+417	0x2b8d80	46	非常に難しい。フォースクラッシュのビットキャノ	
+418	0x2b8db0	42	ンは、ビットから超高速で弾丸が射出される。	
+419	0x2b8de0	46	ＦＬＡＫの標準仕様のシュミクラム。遠距離から浮	FLAK standard:
+420	0x2b8e10	46	遊機雷をばら撒きつつ地雷を設置していく。地雷は	floating/hidden mines.
+421	0x2b8e40	46	通常のものより小さく発見しにくいので注意。しか	
+422	0x2b8e70	46	しその分威力は少なめ。接近されるとタックルを出	
+423	0x2b8ea0	24	してくるので用心しよう。	
+424	0x2b8ec0	46	ＦＬＡＫの標準仕様シュミクラム。也駆喪と同じく	FLAK standard: grenades
+425	0x2b8ef0	46	遠距離型だが、こちらは攻撃的。手榴弾をばら撒き	and fragment shots.
+426	0x2b8f20	46	つつ炸裂弾を狙ってくる。直撃は避けられても破片	
+427	0x2b8f50	46	などに少しずつ当たってじわじわと耐久力を削られ	
+428	0x2b8f80	8	ていく。	
+429	0x2b8f90	46	軍仕様のシュミクラム。中距離からの射撃で弾幕を	Military unit: mid-range
+430	0x2b8fc0	46	張りつつ停滞機雷を仕掛ける戦法をとる。敵が空中	fire and stall mines.
+431	0x2b8ff0	46	にいると即座にフォースクラッシュを出す傾向があ	
+432	0x2b9020	46	る。中距離戦は強いが、近距離、遠距離戦になると	
+433	0x2b9050	34	あまり効果的な技は所有していない。	
+434	0x2b9078	46	常に距離を取り、遮蔽物に隠れコンタクトボムと地	Ambusher with contact
+435	0x2b90a8	46	雷を仕掛ける戦術を展開。遮蔽物の多い場所ではか	bombs and mines.
+436	0x2b90d8	46	なりの強さを発揮する。敵に近づかれると装甲の厚	
+437	0x2b9108	46	いタックル攻撃を出す。仲間として活動する場合は	
+438	0x2b9138	30	非常に心強い存在となるだろう。	
+439	0x2b9158	46	彩音の性格上基本戦法は接近してからの格闘戦。モ	Ayane: rushdown melee
+440	0x2b9188	46	ーニングスターやタックルで中距離から攻め立て、	with pile bunker.
+441	0x2b91b8	46	パイルバンカーやスピンキックの接近戦を狙ってく	
+442	0x2b91e8	46	る。遠距離兵器も強力な装備が充実しており、バル	
+443	0x2b9218	34	カン砲やホーミングミサイルも強力。	
+444	0x2b9240	46	何年も前にシュミクラムユーザーを降りた八木澤は	Yagisawa: melee combo master.
+445	0x2b9270	46	格闘戦の鬼。近づかれると怒涛のコンボを叩き込ま	
+446	0x2b92a0	46	れる。フォースクラッシュの双氣武雷掌をコンボの	
+447	0x2b92d0	46	シメに使ってくる事もある。こちらの攻撃を読んで	
+448	0x2b9300	38	避けつつ裏拳などを狙ってくる事もある。	
+449	0x2b9328	46	珍しい二足歩行型のウィルス。常にのらりくらりと	Two-legged virus that
+450	0x2b9358	46	歩き回っている。ある程度近づくと変形して突進し	charges and drills.
+451	0x2b9388	46	てくるので注意。近距離で出すドリルは威力はさほ	
+452	0x2b93b8	46	どないものの、装甲を崩す効果が高い。まれにピン	
+453	0x2b93e8	36	ポン弾を発射してくるが、威力は皆無。	
+454	0x2b9410	46	飛刀の遠距離支援型シュミクラム。距離が離れると	Flying Blade support
+455	0x2b9440	46	スナイパーライフルを発射してくる。じっとしてい	sniper with mines.
+456	0x2b9470	46	ると当たりやすい。たまに仕掛ける地雷は当たると	
+457	0x2b94a0	46	大ダメージ。７方向に発射される電子弓は、密着し	
+458	0x2b94d0	40	て全弾喰らうと大ダメージになるので注意。	
+459	0x2b9500	46	歩きながら距離を詰め、接近戦を挑んでくる。装甲	Slow armored melee
+460	0x2b9530	46	が厚めなのが特徴。移動は遅いが、各種突進系の打	unit with charges.
+461	0x2b9560	46	撃技を軸に一気に懐に潜り込んでくる。距離が離れ	
+462	0x2b9590	46	ると、たまに地雷を仕掛ける事がある。強力な遠距	
+463	0x2b95c0	40	離攻撃を持っていないので、離れて戦おう。	
+464	0x2b95f0	46	カプチーノの性能を上げたウィルス。遠距離から唐	Upgraded Cappuccino with fast rush.
+465	0x2b9620	46	突に出してくる突進は、スピードがある。ドリルミ	
+466	0x2b9650	46	サイルに当たると長時間行動不能になり、非常に危	
+467	0x2b9680	46	険。ごくまれに巨大な銃器を出して強力なエネルギ	
+468	0x2b96b0	28	ー弾を発射してくる事がある。	
+469	0x2b96d0	46	スピードが速く、常に射撃しながら追いかけてきて	Fast chaser with tonfa
+470	0x2b9700	46	トンファーや蹴りを狙ってくる。トンファーは突進	and kick attacks.
+471	0x2b9730	46	力があるので注意。蹴りに当たると浮かされ、ジャ	
+472	0x2b9760	46	ンプ射撃の追い討ちを狙ってくる。空中に逃げても	
+473	0x2b9790	36	ジャンプして攻撃してくるので要注意。	
+474	0x2b97b8	46	中間距離をうろつきながら遠距離攻撃をしてくる。	Mid-range zoner with
+475	0x2b97e8	46	遠距離攻撃は威力は低いが少し浮くので、操作が混	low-power shots.
+476	0x2b9818	46	乱しないよう注意が必要。こちらが接近すると、途	
+477	0x2b9848	46	端に接近戦を挑んでくる。接近戦は威力はないが手	
+478	0x2b9878	38	数勝負で、次々と攻撃を繰り出してくる。	
+479	0x2b98a0	46	遠距離支援型シュミクラム。常に距離をとろうとす	Long-range support
+480	0x2b98d0	46	る。赤いエネルギー弾は壁に貼りつく効果がある。	with napalm pods.
+481	0x2b9900	46	肩ポッドから大量のナパーム弾を放つ時がある。爆	
+482	0x2b9930	46	風に当たるとダウンしてしまう。常に軸をずらして	
+483	0x2b9960	40	逃げるので、直線的な攻撃は当たりにくい。	
+484	0x2b9990	46	忍者のような風貌の非常に身軽なシュミクラム。小	Light ninja unit with long reach.
+485	0x2b99c0	46	さく跳ねながら接近し近距離攻撃を狙ってくる。手	
+486	0x2b99f0	46	が伸びるのでリーチは長い。また、上空に逃げても	
+487	0x2b9a20	46	斜め上に手を伸ばしてくる。ジャンプして一気に間	
+488	0x2b9a50	46	合いを詰め、爪で何度も引っ掻いてくる事がある。	
+489	0x2b9a80	46	完全遠距離支援型のシュミクラムで、前方広範囲に	Long-range support:
+490	0x2b9ab0	46	弾をバラ撒いてくるので中距離戦に強い。ハードモ	wide bullet spread.
+491	0x2b9ae0	46	ードではまれに障害物を貫通するビームを発射して	
+492	0x2b9b10	46	くるので注意。打撃技は所有していないので格闘戦	
+493	0x2b9b40	24	で一気にたたみかけよう。	
+494	0x2b9b60	46	両手に備え付けられた巨大なクローが主武器。クロ	Giant claw fighter with grabs.
+495	0x2b9b90	46	ー技は多彩で、アッパーで浮かせてクロー回転で大	
+496	0x2b9bc0	46	ダメージを狙ってくる。中距離では、クローを伸ば	
+497	0x2b9bf0	46	して手元に引き寄せようとしてくる。ハードモード	
+498	0x2b9c20	42	ではクローを何度も突き出して突進してくる。	
+499	0x2b9c50	46	メインの攻撃は中間距離からのスライディング。手	Tricky mid-range
+500	0x2b9c80	46	榴弾を投げてから別の攻撃を仕掛けてきたりといや	slider with grenades.
+501	0x2b9cb0	46	らしい行動が得意。停滞機雷は見づらい上に敵の側	
+502	0x2b9ce0	46	面に発射されるので、ダッシュ攻撃のルートを封じ	
+503	0x2b9d10	8	られる。	
+504	0x2b9d20	46	打撃技オンリーの完全近距離型シュミクラム。こち	Close-range brawler
+505	0x2b9d50	46	らの攻撃を横飛びで避けつつタックルからのコンボ	with heavy punches.
+506	0x2b9d80	46	を狙ってくる。一発一発が重く威力が高め。特に４	
+507	0x2b9db0	46	本の腕で同時に殴るパンチは痛い。ハードモードだ	
+508	0x2b9de0	28	とさらに百烈拳を出してくる。	
+509	0x2b9e00	46	旧型のシュミクラムだが、装甲が厚い。常にピョン	Old armored hopper
+510	0x2b9e30	46	ピョン跳ねながら接近してくる。手が長いのでリー	with ground slams.
+511	0x2b9e60	46	チがあり、地面を何度も激しく叩く攻撃を喰らうと	
+512	0x2b9e90	46	ダウンさせられてしまう。ハードモードではシール	
+513	0x2b9ec0	36	ドでこちらの攻撃を遮断する事がある。	
+514	0x2b9ee8	46	車両タイプの大型ウィルス。レーザー、火炎放射器	Vehicle virus with
+515	0x2b9f18	46	などの兵器を所有しており、どれも強力。特に火炎	laser and flamethrower.
+516	0x2b9f48	46	放射器はこちらの防御兵器では相殺できないので注	
+517	0x2b9f78	46	意。あまり接近するとタックルからの踏みつけ攻撃	
+518	0x2b9fa8	12	をしてくる。	
+519	0x2b9fb8	46	動きが鈍く重いが装甲が厚く、たまに上空へ飛んで	Slow armored unit with
+520	0x2b9fe8	46	からの強烈なパンチ攻撃を出してくる。難易度によ	bombs and punches.
+521	0x2ba018	46	っては、距離が離れると全方位にコンタクトボムを	
+522	0x2ba048	46	発射してくる。遮蔽物の多いマップではやっかい。	
+523	0x2ba078	46	牽制で出してくる単発ガンも速度があり嫌らしい。	
+524	0x2ba0a8	46	コウガと同じく忍者の風貌をしたシュミクラム。こ	Kouga-type ninja with
+525	0x2ba0d8	46	ちらはコウガと違い、中距離を維持しながら手裏剣	shuriken barrage.
+526	0x2ba108	46	を乱発してくる。上空からの攻撃が多く、こちらの	
+527	0x2ba138	46	攻撃を当てるのが難しい。逆に近距離戦はコウガに	
+528	0x2ba168	26	比べて少々弱くなっている。	
+529	0x2ba188	46	高速機動で追跡し、ドリルで攻撃をしてくる。中距	Fast drill unit
+530	0x2ba1b8	46	離から出すドリルアタックはホーミング精度が高く	with homing attacks.
+531	0x2ba1e8	46	非常に高性能なので、要注意。中距離で出すドリル	
+532	0x2ba218	46	ミサイルも動きを止められるので危険。ドリルを地	
+533	0x2ba248	44	面に突き刺しダウン追い討ちしてくる事もある。	
+534	0x2ba278	46	強力な遠距離兵器を多数搭載したシュミクラム。遠	Missile and gatling
+535	0x2ba2a8	46	距離からのガトリング砲はダッシュで上手く逃げよ	long-range unit.
+536	0x2ba2d8	46	う。左右の肩ポッドから出すホーミング弾はホーミ	
+537	0x2ba308	46	ング精度が高め。ハードモードでは強力な相殺能力	
+538	0x2ba338	30	を持ったナパームを出してくる。	
+539	0x2ba358	46	タンク型の大型ウィルス。タンク型にしては移動は	Tank virus with
+540	0x2ba388	46	速めで、近距離攻撃を狙ってくる。左右のアームを	spinning arm attacks.
+541	0x2ba3b8	46	振り回す攻撃は喰らうと大ダメージになる。装甲が	
+542	0x2ba3e8	46	厚く、強引に出してくるので、あまり近距離戦には	
+543	0x2ba418	26	付き合わないようにしよう。	
+544	0x2ba438	46	近・中距離で多彩な打撃攻撃を仕掛けてくる。接近	Aggressive close/mid-range brawler.
+545	0x2ba468	46	からの打撃技は、踏み込んで攻撃してくるのでなか	
+546	0x2ba498	46	なか逃げられない。上空からの急襲も得意としてお	
+547	0x2ba4c8	46	り、うかつに遠距離攻撃を出すとジャンプ斬りの餌	
+548	0x2ba4f8	44	食になる。こちらの攻撃を防御で防ぐ事もある。	
+549	0x2ba528	46	小型ウィルスをばら撒く空母のような役目を果たす	Carrier virus that
+550	0x2ba558	46	巨大ウィルス。湧き出る小型ウィルスはこちらの攻	spawns small viruses.
+551	0x2ba588	46	撃で消せるが弾道の低い攻撃でないと当たらない。	
+552	0x2ba5b8	46	距離が離れるとウィルスの他に浮遊機雷もばら撒く	
+553	0x2ba5e8	16	ので非常に厄介。	
+554	0x2ba600	46	金色の鎧を纏った飛刀の中でも強い部類に入るシュ	Gold-armored fast sword attacker.
+555	0x2ba630	46	ミクラム。普段はのろのろと歩いているが突然超高	
+556	0x2ba660	46	速で間合いを詰め、強力な斬り攻撃を出してくる。	
+557	0x2ba690	46	この攻撃はこちらの射撃に合わせて出してくる事が	
+558	0x2ba6c0	40	多いので、中間距離での迂闊な射撃は危険。	
+559	0x2ba6f0	46	滞空時間の長いジャンプで周囲を飛び跳ねながら遠	Jumping sniper with bombs.
+560	0x2ba720	46	距離攻撃を狙ってくる。距離が離れるとスナイパー	
+561	0x2ba750	46	ライフルを乱射してくる。難易度によっては、全方	
+562	0x2ba780	46	向に爆弾を転がしだして手がつけられなくなる。対	
+563	0x2ba7b0	44	空兵器がないとかなり苦戦を強いられるだろう。	
+564	0x2ba7e0	46	機動性能が非常に高い格闘用シュミクラム。そのう	Fast melee rusher with combos.
+565	0x2ba810	46	え速度のある突進技を持っているので直線的なダッ	
+566	0x2ba840	46	シュで逃げていては捕まってしまう。コンボ技術も	
+567	0x2ba870	46	高いので近づかれないようにしよう。装甲はそれほ	
+568	0x2ba8a0	20	ど高くないのが救い。	
+569	0x2ba8b8	46	特殊なチェーンを自在に操る、飛刀でも最強クラス	Chain-wielding elite
+570	0x2ba8e8	46	のシュミクラム。機動力が高くリーチもある強敵。	with high mobility.
+571	0x2ba918	46	中距離ではチェーンを切り離して射撃兵器として使	
+572	0x2ba948	46	用してきたりする。ハードモードではチェーンを切	
+573	0x2ba978	30	り離し地雷代わりにもしてくる。	
+574	0x2ba998	46	凶悪な射撃兵器を多数搭載した最強のウィルス。キ	Strongest virus with
+575	0x2ba9c8	46	ャノン砲は弾速があり見づらくヒットしやすい。上	heavy firepower.
+576	0x2ba9f8	46	空にミサイルを放つ攻撃は威力が高く喰らうと致命	
+577	0x2baa28	46	的。ハードモードでは砲塔を回転させ全方向に浮遊	
+578	0x2baa58	32	機雷をばら撒く攻撃も出してくる。	
+579	0x2baa80	46	飛刀最強のシュミクラム。複数の腕を持ち、様々な	Flying Blade's strongest
+580	0x2baab0	46	武器から繰り出す攻撃はどれも凶悪。１度攻撃を喰	multi-armed unit.
+581	0x2baae0	46	らうと耐久力を一気に減らされる恐れがある。威嚇	
+582	0x2bab10	46	してからの突進攻撃も性能が高い。こちらの攻撃も	
+583	0x2bab40	24	各種シールドで防がれる。	
+584	0x2bab60	46	悪魔のような風貌の漆黒のシュミクラムを操る。外	Black demon unit with
+585	0x2bab90	46	見の通り、地上より空中にいる事の方が多い。数々	traps and air attacks.
+586	0x2babc0	46	の嫌らしいトラップ兵器を駆使し、戦いの主導権を	
+587	0x2babf0	46	握る。近距離・遠距離共に得意で、フォースクラッ	
+588	0x2bac20	46	シュ技も豊富な、まさに悪魔のような強さを誇る。	
+589	0x2bac50	46	ＶＳＳ社の軽量級シュミクラム。速度のある旋回行	Light VSS unit with
+590	0x2bac80	46	動で相手を撹乱させ、空中戦を主体としたトリッキ	fast air maneuvers.
+591	0x2bacb0	46	ーな攻めをみせる。基本的に装甲は薄いが、シール	
+592	0x2bace0	46	ドで突進する攻撃時は非常に装甲が厚くなる。空中	
+593	0x2bad10	40	から斜め下に突きを出す攻撃の性能が高い。	
+594	0x2bad40	46	遠距離支援用にカスタマイズされたＶＳＳ社の重量	Heavy VSS support with thick armor.
+595	0x2bad70	46	級シュミクラム。装甲が厚く、ダメージを気にせず	
+596	0x2bada0	46	強引に攻撃してくる。ラインレーザーを多用してく	
+597	0x2badd0	46	るのでじっとしていると危険。上空にジャンプした	
+598	0x2bae00	44	ら、強烈な頭突き攻撃を出してくるので要注意。	
+599	0x2bae30	46	ＶＳＳ社の多脚タイプのシュミクラムで、昆虫のよ	Multi-leg VSS insect
+600	0x2bae60	46	うな動きをする。意外と機動力があり、接近しての	unit with grabs.
+601	0x2bae90	46	打撃を狙ってくる。至近距離になると掴まれて真上	
+602	0x2baec0	46	に放り投げられる。その後は対空追い討ちやダウン	
+603	0x2baef0	28	追い討ちを入れられてしまう。	
+604	0x2baf10	46	ＶＳＳ社の浮遊タイプで、後方からの撹乱攻撃に特	Floating VSS disruptor
+605	0x2baf40	46	化したシュミクラム。重力弾はヒットしてもダメー	with gravity shots.
+606	0x2baf70	46	ジは皆無だが、凄まじい勢いで弾かれる為混乱して	
+607	0x2bafa0	46	しまう。接近すると、地面に降りて周囲に電撃を発	
+608	0x2bafd0	34	生させる。対空兵器がないと厳しい。	
+609	0x2baff8	46	ＶＳＳの精鋭、α部隊が誇るシュミクラムの一機。	Alpha TYPE-02H with homing lasers.
+610	0x2bb028	46	TYPE-02Hを強化しており、移動速度がさらに増して	
+611	0x2bb058	46	いる。空中からの突き攻撃には感電効果が付加。遠	
+612	0x2bb088	46	距離時は回避の難しいホーミングレーザーを２発発	
+613	0x2bb0b8	12	射してくる。	
+614	0x2bb0c8	46	TYPE-03Rを強化しており、光学兵器の数も増えてい	TYPE-03R upgrade
+615	0x2bb0f8	46	る。上空から真下にレーザーを投下し続ける攻撃は	with optical barrage.
+616	0x2bb128	46	ダウン中に喰らうと非常に危険。たまに出してくる	
+617	0x2bb158	42	拡散エネルギーボールも高威力なので要注意。	
+618	0x2bb188	45	TYPE-07FLを強化しており、装甲の高いダッシュか	TYPE-07FL upgrade
+619	0x2bb1b8	46	ら強引に近距離攻撃を狙ってくる。遠距離戦で放つ	with electric nets.
+620	0x2bb1e8	46	電磁ネットはホーミングする上、当たると感電して	
+621	0x2bb218	12	非常に厄介。	
+622	0x2bb228	46	TYPE-09Aを強化しており、同様に遠距離撹乱がメイ	TYPE-09A upgrade with homing shots.
+623	0x2bb258	46	ンだが、遮蔽物をも回り込んで移動するホーミング	
+624	0x2bb288	46	弾を放つ。接近時の放電も規模が増しており、さら	
+625	0x2bb2b8	38	にこちらの攻撃をバリアで防ぐ事がある。	
+626	0x2bb2e0	46	TYPE-02Hと同性能だが、月菜はシュミクラムユーザ	Tsukina's TYPE-02H;
+627	0x2bb310	46	ーとしてまだ未熟な為性能を１００％引き出せてい	still unrefined.
+628	0x2bb340	46	ない。最初はよくずっこける。ただ、無数のホーミ	
+629	0x2bb370	46	ングレーザーを射出するフォースクラッシュは命中	
+630	0x2bb3a0	14	率が高く強力。	
+631	0x2bb3b0	46	α部隊として行動するようになった月菜のシュミク	Tsukina's new unit;
+632	0x2bb3e0	46	ラムで、ＶＳＳ次期シュミクラムのテストを兼ねて	electronic arrows.
+633	0x2bb410	46	いる。真上に放つ電子矢は遮蔽物を完全に無視して	
+634	0x2bb440	46	敵の頭上に落ちる。近距離攻撃も多彩になった。し	
+635	0x2bb470	38	かし装甲は低めなので防御面に不安あり。	
+636	0x2bb498	46	洗脳状態の月菜が操る。洗脳されていない時に比べ	Brainwashed Tsukina;
+637	0x2bb4c8	46	行動が機敏になり所有兵器も増えている。中距離で	faster and stronger.
+638	0x2bb4f8	46	はパルスレーザーとレーザーライフル、近距離では	
+639	0x2bb528	46	スタンガンで動きを止めてから攻めてくる。フォー	
+640	0x2bb558	38	スクラッシュのプラズマコレダーは強力。	
+641	0x2bb580	46	光学兵器を搭載したウィルス。近づくと電撃を発す	Optical virus with
+642	0x2bb5b0	46	るが威力はあまりない。性能が少し上がるとレーザ	electric and laser shots.
+643	0x2bb5e0	46	ーを放つようになる。距離が離れるとブロックバリ	
+644	0x2bb610	34	アを張って仲間を支援する事もある。	
+645	0x2bb638	46	基本戦法は遠距離からの小型ミサイルで、じわじわ	Missile virus with
+646	0x2bb668	46	と耐久力を削ってくる。接近されるとノコギリを突	saw rush and tackle.
+647	0x2bb698	46	き出して突進攻撃をしてきたり、地面に降りてタッ	
+648	0x2bb6c8	24	クルを決めてきたりする。	
+649	0x2bb6e8	46	自らはあまり積極的に動かず、相手との距離で攻撃	Distance-switching virus
+650	0x2bb718	46	を切り替えてくるウィルス。中距離では、威力はな	with bombs and grabs.
+651	0x2bb748	46	いがヒットすると少し浮く爆弾を出してくる。距離	
+652	0x2bb778	46	を詰めるとアームで引き寄せ噛み付いた後に突き飛	
+653	0x2bb7a8	22	ばす攻撃を狙ってくる。	
+654	0x2bb7c0	46	蟹型の小型ウィルス。座高が低く、横移動ばかりす	Small crab virus
+655	0x2bb7f0	46	るので攻撃が当たりにくい。基本は中距離からの針	that jumps and rams.
+656	0x2bb820	46	飛ばし攻撃。密着すると自らを回転させる打撃攻撃	
+657	0x2bb850	14	を出してくる。	
+658	0x2bb860	46	レギオスと同型のウィルスだが、こちらは非常に攻	Aggressive Legion-type that bites.
+659	0x2bb890	46	撃的。常に標的を追跡し、隙あらば噛み付いてこよ	
+660	0x2bb8c0	46	うとする。ただ強力な射撃兵器は持っていない為、	
+661	0x2bb8f0	46	逃げながら遠距離攻撃をしていればあまり恐い相手	
+662	0x2bb920	10	ではない。	
+663	0x2bb930	46	マリーンと同じく蟹型のウィルス。ただこちらは横	Marine-type crab that
+664	0x2bb960	46	歩きだけでなく前進もしてくる。マリーンに比べて	advances and rushes.
+665	0x2bb990	46	獰猛で積極的に攻撃を仕掛けてくる。中間距離では	
+666	0x2bb9c0	46	浮遊後多段ヒットする突進を出してくる事がある。	
+667	0x2bb9f0	46	ＦＬＡＫが開発した警備ウィルス。バルカン砲など	FLAK guard virus
+668	0x2bba20	46	で攻撃してくるが、数で攻めない限りは非力。接近	with vulcan cannon.
+669	0x2bba50	44	されるとエネルギーボールを盾に突進してくる。	
+670	0x2bba80	46	ＦＬＡＫが開発した警備ウィルス。ハンタードッグ	FLAK guard flyer that drops bombs.
+671	0x2bbab0	46	より少しだけ高い位置で飛行し、上空から爆弾をば	
+672	0x2bbae0	46	ら撒いてくる。下に標的がいると真下に向かってバ	
+673	0x2bbb10	20	ーナーを吹き付ける。	
+674	0x2bbb28	46	一般企業が開発した遠距離支援型のウィルス。軍や	Corporate support
+675	0x2bbb58	46	飛刀が採用している。群れをなして数で攻めてくる	virus that bombards.
+676	0x2bbb88	46	事が多い。距離が離れるとひたすら砲撃してくる。	
+677	0x2bbbb8	46	接近されると、体を球状にしてゴロゴロと転がって	
+678	0x2bbbe8	36	くる。この時は装甲が厚くなっている。	
+679	0x2bbc10	46	常にピョンピョンと跳ねながら移動するウィルス。	Hopping virus with hidden headbutt.
+680	0x2bbc40	46	地面に潜り込んでからの頭突き攻撃は、射撃兵器は	
+681	0x2bbc70	46	当たらなくなる。たまに遠くで何もせず跳ね回って	
+682	0x2bbca0	36	る時もあり、バカにされた気分になる。	
+683	0x2bbcc8	46	核融合炉を起爆させる為に作られたウィルス。起爆	Reactor virus that
+684	0x2bbcf8	46	を優先させる為、たいした攻撃はできない。外敵が	tries to self-destruct.
+685	0x2bbd28	46	近づくと逃げ回り、距離が離れると起爆の準備の為	
+686	0x2bbd58	24	に地面に触手を突き刺す。	
+687	0x2bbd78	46	ゼロ・レイバーと同型だがこちらのウィルスは少し	Upgraded Zero Raver
+688	0x2bbda8	46	性能が高い。地面に潜ってからの頭突きは、突進速	with faster headbutt.
+689	0x2bbdd8	46	度が非常に速く、ゼロ・レイバーのそれと違い当た	
+690	0x2bbe08	46	るとダウンしてしまう。接近されると怪音波を放っ	
+691	0x2bbe38	16	て威嚇してくる。	
+692	0x2bbe50	46	ハンタードッグをバージョンアップさせ、性能強化	Upgraded Hunterdog with beam shots.
+693	0x2bbe80	46	されたウィルス。移動速度が増しており、攻撃頻度	
+694	0x2bbeb0	46	も速くなっている。射撃兵器はバルカンからビーム	
+695	0x2bbee0	18	に変更されている。	
+696	0x2bbef8	45	ガーランド-03と同型のウィルス。大型化されてい	Improved Garland-03
+697	0x2bbf28	46	るにもかかわらず機動力が格段にアップしており、	with high mobility.
+698	0x2bbf58	46	機敏な動きをする。かなり高い位置を飛行するので	
+699	0x2bbf88	44	対空兵器がないと安定して撃ち落すのは難しい。	
+700	0x2bbfb8	46	バチェラが作り上げた、一見するとビットのような	Bachelor bit-like
+701	0x2bbfe8	46	形状のウィルス。攻撃自体もビットのようなものが	virus with lasers.
+702	0x2bc018	46	多い。非常に機動力があり、標的の周囲を旋回しな	
+703	0x2bc048	38	がらレーザーやガトリングで攻め立てる。	
+704	0x2bc070	46	バチェラが作り上げたウィルスの１つで、チェーン	Bachelor chainsaw
+705	0x2bc0a0	46	ソーを振り回す危ないやつ。標的を追いかける事し	virus with high speed.
+706	0x2bc0d0	46	かプログラムされていない。機動力は高いがダッシ	
+707	0x2bc100	44	ュに慣性がついていて急に方向転換が出来ない。	
+708	0x2bc130	46	バチェラが作り上げた、蜘蛛型のウィルス。大群で	Bachelor spider virus
+709	0x2bc160	46	現れる事が多い。ゆったりとしたジャンプで接近し	with drill legs.
+710	0x2bc190	46	主に上空から攻めてくる。脚をドリル状に回転させ	
+711	0x2bc1c0	46	真下に突っ込む攻撃は威力が高い。飛びつかれ身動	
+712	0x2bc1f0	36	きが取れなくなると目も当てられない。	
+713	0x2bc218	46	リバイアサンから生み出された未知のウィルス。遠	Leviathan virus with
+714	0x2bc248	46	距離では稲妻を発する弾を四方八方にばら撒き、中	lightning and bubbles.
+715	0x2bc278	46	距離では泡のような攻撃を浴びせてくる。また、小	
+716	0x2bc2a8	46	型のウィルスのようなものを発生させながら自ら接	
+717	0x2bc2d8	20	近してくる事もある。	
+718	0x2bc2f0	46	リバイアサンから生み出された未知のウィルス。軟	Leviathan soft virus
+719	0x2bc320	46	体生物のような形状をしており、泳ぐように移動し	that bites and inks.
+720	0x2bc350	46	ながら、墨のようなものを吐きつける。近くに標的	
+721	0x2bc380	46	がいたら飛びついて噛み付いてくる。噛み付かれて	
+722	0x2bc3b0	40	いる間は身動きが取れないので非常に危険。	
+723	0x2bc3e0	46	装甲の高い超重量級シュミクラムを操る。動きは重	Heavy armored unit
+724	0x2bc410	46	いが、有り余る火器兵器をメインに相手を近づけな	with wide fire attacks.
+725	0x2bc440	46	い。辺り一帯を火の海と化す攻撃が多く、じわじわ	
+726	0x2bc470	46	と耐久力を削られる。近距離戦は槍を主体とした攻	
+727	0x2bc4a0	36	撃を得意とし、リーチが長いので注意。	
+728	0x2bc4c8	46	彩音のシュミクラムが変形した姿。特殊カスタマイ	Ayane's transformed
+729	0x2bc4f8	46	ズされており全てにおいて性能がアップしている。	unit with tackles.
+730	0x2bc528	46	高性能なタックルから、重い連続攻撃を叩き込んで	
+731	0x2bc558	46	くる。トラップ兵器のスイングワイヤーは非常に厄	
+732	0x2bc588	38	介なので、こちらの攻撃で相殺させよう。	
+733	0x2bc5b0	46	驚異的な光学兵器を多数搭載したＶＳＳの超重量級	VSS super-heavy
+734	0x2bc5e0	46	シュミクラム。どの光学兵器もひと癖あり、対処法	optical weapons unit.
+735	0x2bc610	44	を見出すまでは苦戦するだろう。フォースクラッ	
+736	0x2bc640	46	シュも全て光学兵器で高性能なものが揃っている。	
+737	0x2bc670	42	巨大な為、ダウン中にもパンチなどが当たる。	
+738	0x2bc6a0	46	旧型のシュミクラムを愛用。格闘戦の鬼で、打撃コ	Old-type melee master
+739	0x2bc6d0	46	ンボを極めている。遠距離戦は苦手だが、装甲の高	with dash combos.
+740	0x2bc700	44	いダッシュで一気に間合いを詰めてくる。ハード	
+741	0x2bc730	46	モードのみ、直線上に進む爆風を出すようになる。	
+742	0x2bc760	42	壁を反射して戻ってくるので非常にやっかい。	
+743	0x2bc790	46	体にリングを纏った、手加減なしの本気状態。リン	Ring-clad true form
+744	0x2bc7c0	46	グを使って空中移動しつつ、様々なビット攻撃を仕	with bit attacks.
+745	0x2bc7f0	46	掛けてくる。対空兵器がないと落とすのは難しい。	
+746	0x2bc820	46	ビットの種類も増えており、特に電撃を長時間放出	
+747	0x2bc850	18	するビットは強力。	
+748	0x2bc868	46	ウィルスによって玲佳の手中に落ちており、ネット	Reika's virus form that teleports.
+749	0x2bc898	46	の法則を完全に無視し、瞬間移動してくる。ウィル	
+750	0x2bc8c8	46	スのようなものを吐き出しながら、上空から圧殺し	
+751	0x2bc8f8	46	ようとしてくる。フォースクラッシュのレーザーは	
+752	0x2bc928	34	遮蔽物を完全に無視してくる凶悪さ。	
+753	0x2bc950	46	ネット世界で表現される影の憐の姿。最強にして最	Shadow Renn, the final enemy.
+754	0x2bc980	46	後の相手となる。ネットの法則を完全に無視してお	
+755	0x2bc9b0	46	り瞬間移動を多用する。空中に浮いている事が多い	
+756	0x2bc9e0	46	ので対空兵器が役に立つ。フォースクラッシュで影	
+757	0x2bca10	42	の憐に吸い込まれると一撃で消滅してしまう。	
+758	0x2bca58	24	得意間合い　：　近距離	Range: Close
+759	0x2bca78	20	戦闘した回数　：　%d	Battles: %d
+760	0x2bcad8	46	？？？？？？？？？？？？？？？？？？？？？？？	???????????
+761	0x2bcb30	24	得意間合い　：　遠距離	Range: Far
+762	0x2bcba0	8	兵器装備	Weapons
+763	0x2bcbb0	4	練習	Spar
+764	0x2bcbb8	8	兵器開発	Develop
+765	0x2bcbc8	4	情報	Info
+766	0x2bcbd0	8	ファイル	File
+767	0x2bcbe0	10	オプション	Options
+768	0x2bcbf0	8	戦闘開始	Battle
