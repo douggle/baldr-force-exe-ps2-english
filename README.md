@@ -16,8 +16,16 @@ It keeps the PS2 bytecode, voices, face icons, and timing tags. It does not incl
 - `BGMINFO.DAT`: English music titles.
 - `CHAPTERFLOWINFO.DAT`: English chapter names.
 - `FLOWINFO.DAT`: English scenario flow-chart text.
+- `SLPM_659.04`: 660 English UI strings patched in place (config labels and help, save/load and memory-card messages, menu help, status labels, character names, and concise English profiles for all 75 database enemies). Each enemy profile line is at most 35 characters, and long profiles use two rows of the same profile group. The DB box shows each row as one line, so a longer row would break in the middle of a word.
+- All 62 chapter title cards (`CHAPTER_*.BMP`) and their 62 `_END` cards: Japanese titles removed and redrawn in English.
 - `CONFIG.BMP`: English character names in the voice list, using the names from the PC English patch.
 - `SOUNDMODE.BMP`: English song titles, converted from the PC English `SoundMode.bmp`.
+- `EQUIPMENT.BMP`: English status labels (`ARMED`, `LOCK`, `IN DEV`, `DECODED`) copied from PC `Equipment.bmp`.
+- `SKILLUP.BMP` and `SKILLUN.BMP`: English suspend label and message copied from PC `SkillUp.bmp`.
+- `TITLE_MEN3.BMP` and `TITLE_MEN4.BMP`: English `BALDR NEKO FORCE` mode label in the last menu row.
+- `OAYANE.BMP`, `OMINORI.BMP`, `OREN.BMP`, `ORYAN.BMP`, `OBATCHELOR.BMP`, `OTSUKINA.BMP`: English present-reward messages. The PC patch has no matching images, so the Japanese text is removed and English text is drawn with the tool font; item names come from PC `ItemInfo.DAT`.
+
+The Japanese staff-roll image `STAFF.BMP` is left unchanged because the PC English patch `staffroll1.bmp` is also Japanese.
 
 ## Important script fixes
 
@@ -90,6 +98,7 @@ cp translations/pc_leftover_translations.tsv /tmp/bfpc/
 cp translations/ps2_only_translations.tsv /tmp/bfpc/
 cp translations/equipment_variant_translations.tsv /tmp/bfpc/
 cp translations/config_names.tsv /tmp/bfpc/
+cp translations/gift_messages.tsv /tmp/bfpc/
 ```
 
 ### 3. Patch the PS2 scripts
@@ -105,9 +114,12 @@ This creates the rebuilt scripts in `/tmp/bfps2/patched_scripts`.
 ```bash
 python3 tools/port_interface.py
 python3 tools/port_ui_textures.py
+python3 tools/port_executable.py
 ```
 
-This creates the rebuilt interface files in `/tmp/bfps2/patched_data`. It reads `TOORU.WAZ` from `BALDR_PC_WAZ`, `SoundMode.bmp` from `/tmp/bfpc/bmp_adv`, and `config_names.tsv` from `/tmp/bfpc`.
+This creates the rebuilt interface files in `/tmp/bfps2/patched_data` (including the rebuilt chapter cards) and the patched executable in `/tmp/bfps2/patched/SLPM_659.04`. It reads `TOORU.WAZ` from `BALDR_PC_WAZ`, `SoundMode.bmp`, `Equipment.bmp`, and `SkillUp.bmp` from `/tmp/bfpc/bmp_adv`, and `config_names.tsv` and `gift_messages.tsv` from `/tmp/bfpc`. The texture tool handles the PS2 4-bit and 8-bit `mrgd00` formats in the UI files.
+
+`port_executable.py` also checks the enemy profile rows in `translations/executable_strings.tsv`. It prints a `WARNING:` line when a profile line is longer than 35 characters, has a third English line, or when line 2 is not in the next row of its profile group. Warnings do not stop the build, so read the build output.
 
 ### 5. Repack ALLPAC
 
@@ -115,7 +127,7 @@ This creates the rebuilt interface files in `/tmp/bfps2/patched_data`. It reads 
 python3 tools/repack_patch.py
 ```
 
-This creates `/tmp/bfps2/patched/ALLPAC.HED` and `/tmp/bfps2/patched/ALLPAC.MRG`. If a rebuilt file is larger than its old ALLPAC slot, the script stores it in unused space at the end of ALLPAC.MRG and updates its HED entry. ALLPAC.MRG keeps its original size.
+This creates `/tmp/bfps2/patched/ALLPAC.HED` and `/tmp/bfps2/patched/ALLPAC.MRG`. If a rebuilt file is larger than its old ALLPAC slot, the script stores it in unused space at the end of ALLPAC.MRG and updates its HED entry. It refuses to relocate when no real free space exists; rebuilt UI textures are MZX-compressed to fit their original slots, so no unnamed ALLPAC files are overwritten. ALLPAC.MRG keeps its original size.
 
 ### 6. Write the patch into a copy of the ISO
 
@@ -127,6 +139,7 @@ python3 tools/patch_iso.py "$ISO_SRC" /tmp/bfps2/patched.iso
 
 - ALLPAC.HED: sector `1709123` (byte offset `1709123 * 2048`)
 - ALLPAC.MRG: sector `1709165` (byte offset `1709165 * 2048`)
+- SLPM_659.04: sector `681` (byte offset `681 * 2048`), written when `/tmp/bfps2/patched/SLPM_659.04` exists
 
 Keep the original ISO safe. The script writes to the output path and verifies the bytes after writing.
 
@@ -158,6 +171,8 @@ Press **F9** for the software renderer if the title menu is black. In PCSX2 this
 - `translations/pc_leftover_translations.tsv`: Cleaned English lines for PC records that still had Japanese text.
 - `translations/equipment_variant_translations.tsv`: English descriptions for the 40 unique alternate equipment descriptions used by `EQUIPMENTINFO01` to `EQUIPMENTINFO04`.
 - `translations/config_names.tsv`: English character names for the PS2 `CONFIG.BMP` voice list, mapped to their positions and Japanese names.
+- `translations/gift_messages.tsv`: English present-reward messages for the six PS2 `O*.BMP` images, with text positions and Japanese source text.
+- `translations/executable_strings.tsv`: English replacements for UI strings in `SLPM_659.04`, with file offsets, original byte lengths, and Japanese source text.
 
 ## Windows build steps (PowerShell)
 
@@ -216,10 +231,11 @@ Copy-Item translations\*.tsv "$env:BF_WORK\bfpc\"
 python tools\port_pc_text.py
 python tools\port_interface.py
 python tools\port_ui_textures.py
+python tools\port_executable.py
 python tools\repack_patch.py
 ```
 
-`port_interface.py` reads `TOORU.WAZ` from `BALDR_PC_WAZ`. `port_ui_textures.py` reads `SoundMode.bmp` from `$env:BF_WORK\bfpc\bmp_adv` and `config_names.tsv` from `$env:BF_WORK\bfpc`.
+`port_interface.py` reads `TOORU.WAZ` from `BALDR_PC_WAZ`. `port_ui_textures.py` reads `SoundMode.bmp` from `$env:BF_WORK\bfpc\bmp_adv` and `config_names.tsv` from `$env:BF_WORK\bfpc`. `port_executable.py` writes `$env:BF_WORK\bfps2\patched\SLPM_659.04` and prints `WARNING:` lines for bad enemy profile line breaks.
 
 ### 5. Write the patch into a copy of the ISO
 

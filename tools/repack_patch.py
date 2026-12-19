@@ -28,10 +28,12 @@ def parse_hed(i):
 
 
 max_alloc_end = 0
-for i in range(len(nam) // 32):
-    if not nam[i * 32:(i + 1) * 32].split(b'\0', 1)[0]:
+# ALLPAC.HED has more entries than ALLPAC.NAM. The unnamed entries are real
+# files too (the game loads them by index), so include every HED entry.
+for i in range(len(hed) // 8):
+    b, o, size, rs = parse_hed(i)
+    if rs == 0 or o + rs > len(mrg):
         continue
-    _, o, _, rs = parse_hed(i)
     max_alloc_end = max(max_alloc_end, o + rs)
 next_free = (max_alloc_end + 0x7FF) & ~0x7FF
 
@@ -63,7 +65,7 @@ for path in targets:
     else:
         new_off = next_free
         new_rsize = size_sect_new * 0x800
-        assert new_off + new_rsize <= len(mrg), (name, new_off, new_rsize, len(mrg))
+        assert new_off + new_rsize <= len(mrg), ('no free space in ALLPAC.MRG for ' + name, new_off, new_rsize, len(mrg))
         mrg[new_off:new_off + len(new)] = new
         if len(new) < new_rsize:
             mrg[new_off + len(new):new_off + new_rsize] = b'\x00' * (new_rsize - len(new))

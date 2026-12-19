@@ -1,0 +1,9 @@
+# English text for the PS2 present-reward images (O*.BMP).
+# English item names come from the PC English patch ItemInfo.DAT.
+# file	x0	x1	y0	y1	ps2_japanese	english
+OAYANE.BMP	151	485	380	398	彩音の贈り物を手に入れました	AYANE'S PRESENT ACQUIRED
+OMINORI.BMP	133	492	382	400	みのりの贈り物を手に入れました	MINORI'S PRESENT ACQUIRED
+OREN.BMP	159	470	385	404	憐の贈り物を手に入れました	RENN'S PRESENT ACQUIRED
+ORYAN.BMP	147	501	393	412	リャンの贈り物を手に入れました	LIANG'S PRESENT ACQUIRED
+OBATCHELOR.BMP	130	513	377	396	バチェラの贈り物を手に入れました	BACHELOR'S PRESENT ACQUIRED
+OTSUKINA.BMP	152	485	394	412	月菜の贈り物を手に入れました	TSUKINA'S PRESENT ACQUIRED
