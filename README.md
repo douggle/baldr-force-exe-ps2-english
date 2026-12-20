@@ -169,6 +169,15 @@ Press **F9** for the software renderer if the title menu is black. In PCSX2 this
 
 `BaldrForceEXE-PS2-English.xdelta` is a small patch file (about 1.6 MB) that makes the English ISO from the original Japanese ISO. It does not contain any game data, only the difference between the two ISOs.
 
+Download it from the repository: [BaldrForceEXE-PS2-English.xdelta](https://github.com/douggle/baldr-force-exe-ps2-english/raw/main/BaldrForceEXE-PS2-English.xdelta)
+
+SHA-256 checksums:
+
+```text
+BaldrForceEXE-PS2-English.xdelta  178e3fa564cfcc0dc863e8c1787e1a79b56f8108c0d2b77a43b3805f4a1b8584
+English ISO (after patching)      af1271724201af5c53255087ce9670e875f8ab61fd4a4e1131036f5842317bf2
+```
+
 Use it on an unmodified copy of the original Japanese PS2 ISO:
 
 - File name: `Baldr Force EXE (Japan).iso`
