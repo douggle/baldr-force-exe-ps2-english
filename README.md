@@ -165,6 +165,31 @@ pcsx2 -fastboot /tmp/bfps2/patched.iso
 
 Press **F9** for the software renderer if the title menu is black. In PCSX2 this also works by setting `Settings > Graphics > Renderer` to `Software`.
 
+## Use the xdelta patch
+
+`BaldrForceEXE-PS2-English.xdelta` is a small patch file (about 1.6 MB) that makes the English ISO from the original Japanese ISO. It does not contain any game data, only the difference between the two ISOs.
+
+Use it on an unmodified copy of the original Japanese PS2 ISO:
+
+- File name: `Baldr Force EXE (Japan).iso`
+- Game: Baldr Force EXE (NTSC-J, SLPM-65904)
+- Size: 4,308,369,408 bytes
+
+If your ISO has a different size or is already patched, the patch will fail.
+
+To apply it with DeltaPatcher:
+
+1. Download DeltaPatcher from [github.com/marco-calautti/DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher) and start it.
+2. Open the **Apply patch** tab.
+3. Set **Original file** to your original Japanese ISO.
+4. Set **XDelta patch** to `BaldrForceEXE-PS2-English.xdelta`.
+5. Check **Keep original file** so you keep your Japanese ISO.
+6. Click **Apply patch**.
+
+DeltaPatcher writes the English ISO next to the original file. If you do not check **Keep original file**, DeltaPatcher removes the original file and renames the English ISO over it.
+
+The patched ISO has the same size as the original (4,308,369,408 bytes).
+
 ## Translation files
 
 - `translations/ps2_only_translations.tsv`: English lines for PS2-only dialogue.
